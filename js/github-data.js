@@ -2,7 +2,7 @@
 window.ROHITH_GITHUB_SNAPSHOT = {
   "user": "Rohith-Shimori",
   "profile": {
-    "public_repos": 8,
+    "public_repos": 9,
     "followers": 0,
     "bio": "Engineering clean architectures and agentic systems.",
     "avatar_url": "https://avatars.githubusercontent.com/u/228351330?v=4",
@@ -16,7 +16,7 @@ window.ROHITH_GITHUB_SNAPSHOT = {
       "language": "HTML",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-05T00:30:11Z",
+      "pushed_at": "2026-12-05T23:43:39Z",
       "html_url": "https://github.com/Rohith-Shimori/Rohith-Shimori"
     },
     {
@@ -26,7 +26,7 @@ window.ROHITH_GITHUB_SNAPSHOT = {
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-04T11:54:31Z",
+      "pushed_at": "2026-12-05T04:59:46Z",
       "html_url": "https://github.com/Rohith-Shimori/portfolio"
     },
     {
@@ -80,17 +80,26 @@ window.ROHITH_GITHUB_SNAPSHOT = {
       "html_url": "https://github.com/Rohith-Shimori/Vote_Path"
     },
     {
-      "name": "MVGR-NexUs",
-      "full_name": "Rohith-Shimori/MVGR-NexUs",
-      "description": "This platform is a college-governed but student-driven community space designed to unify campus life — academic, cultural, collaborative, and social. It prioritizes awareness, participation, safety, and belonging over engagement metrics. It empowers clubs and student bodies, enables offline interaction, and uses technology only as a facilitator.",
-      "language": "Dart",
+      "name": "Ananta_Rebirth",
+      "full_name": "Rohith-Shimori/Ananta_Rebirth",
+      "description": "",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-03-14T19:14:57Z",
-      "html_url": "https://github.com/Rohith-Shimori/MVGR-NexUs"
+      "pushed_at": "2026-03-14T19:22:06Z",
+      "html_url": "https://github.com/Rohith-Shimori/Ananta_Rebirth"
     }
   ],
   "commits": [
+    {
+      "repo": "Rohith-Shimori/portfolio",
+      "sha": "638c285",
+      "full_sha": "638c285e760210b1074e7dfb575404ac32c8b2b5",
+      "message": "chore(telemetry): auto-sync live playlist & GitHub Synapse telemetry",
+      "date": "2026-12-05T04:59:45Z",
+      "author": "github-actions[bot]",
+      "url": "https://github.com/Rohith-Shimori/portfolio/commit/638c285e760210b1074e7dfb575404ac32c8b2b5"
+    },
     {
       "repo": "Rohith-Shimori/portfolio",
       "sha": "1221328",
@@ -126,15 +135,6 @@ window.ROHITH_GITHUB_SNAPSHOT = {
       "date": "2026-12-01T12:47:50Z",
       "author": "github-actions[bot]",
       "url": "https://github.com/Rohith-Shimori/portfolio/commit/2be50542206318450cbb5523cae47b2a9a9d5c68"
-    },
-    {
-      "repo": "Rohith-Shimori/portfolio",
-      "sha": "3d76769",
-      "full_sha": "3d76769229cae8f9baebc64718e74231bafa79da",
-      "message": "chore(telemetry): auto-sync live playlist & GitHub Synapse telemetry",
-      "date": "2026-11-30T04:54:37Z",
-      "author": "github-actions[bot]",
-      "url": "https://github.com/Rohith-Shimori/portfolio/commit/3d76769229cae8f9baebc64718e74231bafa79da"
     },
     {
       "repo": "Rohith-Shimori/TruthLens-AI-Agent",
@@ -201,12 +201,12 @@ window.ROHITH_GITHUB_SNAPSHOT = {
     }
   ],
   "languages": {
-    "dart": 59.6,
-    "javascript": 14.6,
-    "html": 13.0,
-    "python": 5.6,
-    "css": 3.8,
-    "plpgsql": 3.4
+    "dart": 46.5,
+    "python": 26.3,
+    "javascript": 11.4,
+    "html": 10.1,
+    "css": 3.0,
+    "plpgsql": 2.6
   },
-  "synced_at": "2026-12-05T04:59:45.541784+00:00"
+  "synced_at": "2026-12-06T04:41:04.814327+00:00"
 };
